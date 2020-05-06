@@ -24,3 +24,18 @@ def topcases(num_city=50):
 if __name__ == '__main__':
     topcases(10)
 ```
+
+##### Output
+```
+Top 10 cities with most number of confirmed cases:
+{'Date': '2020-05-05', 'City': 'Quezon City', 'Count': 1436}
+{'Date': '2020-05-05', 'City': 'City of Cebu', 'Count': 920}
+{'Date': '2020-05-05', 'City': 'City of Manila', 'Count': 730}
+{'Date': '2020-05-05', 'City': 'City of Parañaque', 'Count': 494}
+{'Date': '2020-05-05', 'City': 'City of Makati', 'Count': 460}
+{'Date': '2020-05-05', 'City': 'City of Mandaluyong', 'Count': 404}
+{'Date': '2020-05-05', 'City': 'City of Pasig', 'Count': 301}
+{'Date': '2020-05-05', 'City': 'City of Taguig', 'Count': 278}
+{'Date': '2020-05-05', 'City': 'City of San Juan', 'Count': 241}
+{'Date': '2020-05-05', 'City': 'City of Caloocan', 'Count': 234}
+```
