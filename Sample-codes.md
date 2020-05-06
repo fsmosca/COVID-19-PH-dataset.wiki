@@ -18,7 +18,7 @@ def topcases(num_city=50):
     ret = sorted(ret, key=lambda s: s['Count'], reverse=True)
     for rank, citydict in enumerate(ret):
         print(citydict)
-        if rank >= 10 - 1:
+        if rank >= num_city - 1:
             break
 
 if __name__ == '__main__':
